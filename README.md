@@ -4,6 +4,10 @@
 
  一款面向职场人的便捷简历排版与制作工具，无需注册，打开即用。
 
+> 🧭 **项目定位**：聚焦“编辑—排版—导出”的完整简历制作流程，让内容调整和 A4 版式预览保持在同一工作台。
+>
+> 🧩 **工程取向**：核心功能可由浏览器中的单文件运行，同时保留 Electron 桌面打包路径，便于按使用环境选择。
+
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Windows%20%7C%20Browser-lightgrey.svg)
 ![Version](https://img.shields.io/badge/version-3.0-gold.svg)
@@ -53,6 +57,10 @@
 3. 粘贴简历全文，点击「AI 智能解析并自动填入」
 
 > API Key 仅存储在本地浏览器，不会上传。
+
+> 🔐 **隐私边界**：本地存储仅描述应用侧的数据保存方式；使用 AI 导入时，粘贴的简历内容仍会发送至 DeepSeek API 进行解析。建议先移除身份证号、详细住址等非必要敏感信息。
+>
+> ⚠️ **使用边界**：AI 解析结果与模板排版都需要人工校对；导出前请核实事实、日期、联系方式和换页效果。项目不承诺 ATS 通过率或招聘结果。
 
 ---
 
